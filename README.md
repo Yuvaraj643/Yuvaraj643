@@ -3,11 +3,9 @@
 <h3 align="center">Full Stack Developer</h3>
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=Yuvaraj643&label=Profile%20views&color=0e75b6&style=flat" alt="Yuvaraj643" /> </p>
 
-- 🔭 I’m currently working on [Insta-Vue](https://insta-vue-yn.vercel.app/)
 - 🌱 I’m currently learning **Vue js**
-- 💬 Ask me about **Javascript and React**
 - 📫 How to reach me **vyuvarajnani2001@gmail.com**
-- 👨‍💻 All of my projects are available at **https://portfolio-yuvaraj-v.netlify.app/**
+- 👨‍💻 All of my projects are available at **https://yuvarajv-portfolio.pages.dev/**
 
 <div> <a href="https://www.linkedin.com/in/yuvaraj-v-a1a1811b4" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" target="_blank"></a>
 <a href="https://github.com/Yuvaraj643" target="_blank"><img src="https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white" target="_blank"></a>
